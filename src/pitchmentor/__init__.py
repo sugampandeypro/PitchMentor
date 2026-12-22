@@ -1,0 +1,1 @@
+"""AI-powered football performance analysis and coaching."""
